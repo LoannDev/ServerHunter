@@ -12,5 +12,8 @@
 
 oooor just go into the github's "release" tab     
 if you have an issue type "help" i'm pretty sure it will solve it   
-you don't need any additional infos it's pretty simple
+you don't need any additional infos it's pretty simple  
+
+
+This is the most simple but yet my favourite project so far.
 
